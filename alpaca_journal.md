@@ -1,5 +1,5 @@
 # ALPACA PAPER JOURNAL — SPY
-_Last updated: December 02, 2026 | Day 96 of 90_
+_Last updated: December 02, 2026 | Day 97 of 90_
 _Strategy: Dual-Timeframe SMA Crossover (Fast: 10/30, Regime: 20/50) + Price Override_
 _Source of truth: Alpaca fills | Close prices: Alpaca Market Data API_
 _Signal source: signal_state.json | Narrative: Groq llama-3.1-8b-instant_
@@ -11,7 +11,7 @@ _Signal source: signal_state.json | Narrative: Groq llama-3.1-8b-instant_
 > 📡 **CURRENT SIGNAL** (2026-12-02): **BEARISH**  
 > Fast: MA10 $722.64 | MA30 $746.01  
 > Slow: MA20 $736.48 | MA50 $755.94  
-> Regime: **STRONG_BEAR** | Momentum: **WEAK** | Session: CLOSED
+> Regime: **STRONG_BEAR** | Momentum: **WEAK** | Session: REGULAR
 
 ## Strategy Description
 
@@ -165,6 +165,7 @@ This journal tracks a **dual-timeframe SMA crossover** strategy on SPY:
 | Day 94 | 2026-11-27 | $728.86 | FLAT | — | — | $98,184.04 |
 | Day 95 | 2026-11-30 | $732.13 | FLAT | — | — | $98,184.04 |
 | Day 96 | 2026-12-01 | $739.16 | FLAT | — | — | $98,184.04 |
+| Day 97 | 2026-12-02 | $739.15 | FLAT | — | — | $98,184.04 |
 
 ## Benchmark vs Strategy
 
@@ -266,6 +267,7 @@ This journal tracks a **dual-timeframe SMA crossover** strategy on SPY:
 | Day 94 | 2026-11-27 | $98,184.04 | $98,303.32 | -1.8160% | -1.697% | **-0.119%** |
 | Day 95 | 2026-11-30 | $98,184.04 | $98,744.35 | -1.8160% | -1.256% | **-0.560%** |
 | Day 96 | 2026-12-01 | $98,184.04 | $99,692.50 | -1.8160% | -0.308% | **-1.508%** |
+| Day 97 | 2026-12-02 | $98,184.04 | $99,691.16 | -1.8160% | -0.309% | **-1.507%** |
 
 ## Signal Saved vs Holding
 
@@ -367,6 +369,7 @@ This journal tracks a **dual-timeframe SMA crossover** strategy on SPY:
 | Day 94 | 2026-11-27 | $728.86 | -$898.56 | -$917.40 | Holding would have been **$917.40** better — honest entry |
 | Day 95 | 2026-11-30 | $732.13 | -$721.98 | -$1093.98 | Holding would have been **$1093.98** better — honest entry |
 | Day 96 | 2026-12-01 | $739.16 | -$342.36 | -$1473.60 | Holding would have been **$1473.60** better — honest entry |
+| Day 97 | 2026-12-02 | $739.15 | -$342.90 | -$1473.06 | Holding would have been **$1473.06** better — honest entry |
 
 ---
 
@@ -2827,6 +2830,32 @@ This journal tracks a **dual-timeframe SMA crossover** strategy on SPY:
 
 ---
 
+### Day 97 — 2026-12-02
+
+| Field | Value |
+|---|---|
+| Position | FLAT |
+| Entry (Alpaca fill) | $745.500/share |
+| Close price | $739.15 |
+| Realized P&L (locked) | -$1815.96 |
+| Reference if held | -$342.90 |
+| Signal saved | -$1473.06 |
+| Portfolio value | $98,184.04 |
+| Benchmark value | $99,691.16 |
+| Alpha (cumulative) | -1.507% |
+
+**Regime call:** _fill in_
+
+**Market context:** _fill in_
+
+**Strategy note:** _fill in_
+
+**What I did today:** System exited the position. Realized P&L locked at $-1815.96. Regime: STRONG_BEAR (MA20 $736.48 vs MA50 $755.94). Fast signal (MA10/MA30): bearish. Monitoring for re-entry on next fast golden cross.
+
+**Key learning:** _fill in_
+
+---
+
 ## Strategy Evolution Log
 
 | Date | Change | Rationale |
@@ -2843,4 +2872,4 @@ This journal tracks a **dual-timeframe SMA crossover** strategy on SPY:
 | _add entries here_ | | | | |
 
 ---
-_Day 96 of 90 · Alpaca equity: $99,040.41 · Cumulative alpha vs SPY: -1.508%_
+_Day 97 of 90 · Alpaca equity: $99,040.41 · Cumulative alpha vs SPY: -1.507%_
