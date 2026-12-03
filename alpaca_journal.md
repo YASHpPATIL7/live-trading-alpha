@@ -166,7 +166,7 @@ This journal tracks a **dual-timeframe SMA crossover** strategy on SPY:
 | Day 95 | 2026-11-30 | $732.13 | FLAT | — | — | $98,184.04 |
 | Day 96 | 2026-12-01 | $739.16 | FLAT | — | — | $98,184.04 |
 | Day 97 | 2026-12-02 | $738.85 | FLAT | — | — | $98,184.04 |
-| Day 98 | 2026-12-03 | $736.78 | FLAT | — | — | $98,184.04 |
+| Day 98 | 2026-12-03 | $738.72 | FLAT | — | — | $98,184.04 |
 
 ## Benchmark vs Strategy
 
@@ -269,7 +269,7 @@ This journal tracks a **dual-timeframe SMA crossover** strategy on SPY:
 | Day 95 | 2026-11-30 | $98,184.04 | $98,744.35 | -1.8160% | -1.256% | **-0.560%** |
 | Day 96 | 2026-12-01 | $98,184.04 | $99,692.50 | -1.8160% | -0.308% | **-1.508%** |
 | Day 97 | 2026-12-02 | $98,184.04 | $99,650.69 | -1.8160% | -0.349% | **-1.467%** |
-| Day 98 | 2026-12-03 | $98,184.04 | $99,371.51 | -1.8160% | -0.628% | **-1.188%** |
+| Day 98 | 2026-12-03 | $98,184.04 | $99,633.16 | -1.8160% | -0.367% | **-1.449%** |
 
 ## Signal Saved vs Holding
 
@@ -372,7 +372,7 @@ This journal tracks a **dual-timeframe SMA crossover** strategy on SPY:
 | Day 95 | 2026-11-30 | $732.13 | -$721.98 | -$1093.98 | Holding would have been **$1093.98** better — honest entry |
 | Day 96 | 2026-12-01 | $739.16 | -$342.36 | -$1473.60 | Holding would have been **$1473.60** better — honest entry |
 | Day 97 | 2026-12-02 | $738.85 | -$359.10 | -$1456.86 | Holding would have been **$1456.86** better — honest entry |
-| Day 98 | 2026-12-03 | $736.78 | -$470.88 | -$1345.08 | Holding would have been **$1345.08** better — honest entry |
+| Day 98 | 2026-12-03 | $738.72 | -$366.12 | -$1449.84 | Holding would have been **$1449.84** better — honest entry |
 
 ---
 
@@ -2865,13 +2865,13 @@ This journal tracks a **dual-timeframe SMA crossover** strategy on SPY:
 |---|---|
 | Position | FLAT |
 | Entry (Alpaca fill) | $745.500/share |
-| Close price | $736.78 |
+| Close price | $738.72 |
 | Realized P&L (locked) | -$1815.96 |
-| Reference if held | -$470.88 |
-| Signal saved | -$1345.08 |
+| Reference if held | -$366.12 |
+| Signal saved | -$1449.84 |
 | Portfolio value | $98,184.04 |
-| Benchmark value | $99,371.51 |
-| Alpha (cumulative) | -1.188% |
+| Benchmark value | $99,633.16 |
+| Alpha (cumulative) | -1.449% |
 
 **Regime call:** _fill in_
 
@@ -2901,4 +2901,4 @@ This journal tracks a **dual-timeframe SMA crossover** strategy on SPY:
 | _add entries here_ | | | | |
 
 ---
-_Day 98 of 90 · Alpaca equity: $99,040.41 · Cumulative alpha vs SPY: -1.188%_
+_Day 98 of 90 · Alpaca equity: $99,040.41 · Cumulative alpha vs SPY: -1.449%_
