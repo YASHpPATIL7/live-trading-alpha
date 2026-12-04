@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-03",
-  "session": "REGULAR",
+  "date": "2026-12-04",
+  "session": "AFTER_HOURS",
   "signal": "BEARISH",
-  "ma10": 723.28,
-  "ma30": 745.0,
-  "ma20": 735.71,
-  "ma50": 755.25,
+  "ma10": 725.4,
+  "ma30": 742.68,
+  "ma20": 734.08,
+  "ma50": 753.89,
   "regime": "STRONG_BEAR",
-  "regime_gap_pct": -2.59,
+  "regime_gap_pct": -2.63,
   "momentum": "WEAK",
-  "close": 738.86,
+  "close": 728.08,
   "price_override": false,
-  "price_pct_above_ma50": -2.17
+  "price_pct_above_ma50": -3.42
 }
