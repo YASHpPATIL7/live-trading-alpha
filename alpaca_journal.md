@@ -1,5 +1,5 @@
 # ALPACA PAPER JOURNAL — SPY
-_Last updated: December 04, 2026 | Day 99 of 90_
+_Last updated: December 05, 2026 | Day 99 of 90_
 _Strategy: Dual-Timeframe SMA Crossover (Fast: 10/30, Regime: 20/50) + Price Override_
 _Source of truth: Alpaca fills | Close prices: Alpaca Market Data API_
 _Signal source: signal_state.json | Narrative: Groq llama-3.1-8b-instant_
@@ -8,10 +8,10 @@ _Signal source: signal_state.json | Narrative: Groq llama-3.1-8b-instant_
 > All P&L uses Alpaca fill prices. First entry: **$745.500/share**
 > (2026-07-17, after-hours fill).
 
-> 📡 **CURRENT SIGNAL** (2026-12-04): **BEARISH**  
+> 📡 **CURRENT SIGNAL** (2026-12-05): **BEARISH**  
 > Fast: MA10 $725.4 | MA30 $742.68  
 > Slow: MA20 $734.08 | MA50 $753.89  
-> Regime: **STRONG_BEAR** | Momentum: **WEAK** | Session: AFTER_HOURS
+> Regime: **STRONG_BEAR** | Momentum: **WEAK** | Session: CLOSED
 
 ## Strategy Description
 
