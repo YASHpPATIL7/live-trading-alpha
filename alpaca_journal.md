@@ -11,7 +11,7 @@ _Signal source: signal_state.json | Narrative: Groq llama-3.1-8b-instant_
 > 📡 **CURRENT SIGNAL** (2026-12-09): **BEARISH**  
 > Fast: MA10 $728.74 | MA30 $740.02  
 > Slow: MA20 $731.96 | MA50 $752.06  
-> Regime: **STRONG_BEAR** | Momentum: **WEAK** | Session: AFTER_HOURS
+> Regime: **STRONG_BEAR** | Momentum: **WEAK** | Session: CLOSED
 
 ## Strategy Description
 
