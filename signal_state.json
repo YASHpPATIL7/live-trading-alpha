@@ -1,15 +1,15 @@
 {
   "date": "2026-12-22",
-  "session": "CLOSED",
-  "signal": "NEUTRAL",
-  "ma10": NaN,
-  "ma30": NaN,
-  "ma20": NaN,
-  "ma50": NaN,
-  "regime": "BEAR",
-  "regime_gap_pct": NaN,
-  "momentum": "WEAK",
-  "close": NaN,
+  "session": "REGULAR",
+  "signal": "BEARISH",
+  "ma10": 709.97,
+  "ma30": 723.98,
+  "ma20": 718.07,
+  "ma50": 738.74,
+  "regime": "STRONG_BEAR",
+  "regime_gap_pct": -2.8,
+  "momentum": "RECOVERING",
+  "close": 731.48,
   "price_override": false,
-  "price_pct_above_ma50": NaN
+  "price_pct_above_ma50": -0.98
 }
